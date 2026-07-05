@@ -7,8 +7,8 @@ from products.models import ProductPlatform
 
 from products.services.price_updater import PriceUpdaterService
 
-from scrapers.factories.automation_factory import AutomationFactory
 from scrapers.factories.platform_factory import PlatformFactory
+from scrapers.factories.automation_factory import AutomationFactory
 
 _CONCURRENCY_LIMIT = 3
 
