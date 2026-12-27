@@ -55,12 +55,16 @@ class ProductPlatform(BaseModel):
         max_digits=10, 
         decimal_places=2, 
         db_column='preco_atual', 
-        verbose_name='Preço Atual'
+        verbose_name='Preço Atual',
+        null=True,
+        blank=True
     )
 
     last_checked_at = models.DateTimeField(
         db_column='ultima_verificacao', 
-        verbose_name='Última Verificação'
+        verbose_name='Última Verificação',
+        null=True,
+        blank=True
     )
 
     class Meta:
