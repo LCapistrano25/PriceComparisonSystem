@@ -2,9 +2,9 @@ name: CI Build Check
 
 on:
   push:
-    branches: [ "main", "development" ]
+    branches: [ "main", "developer" ]
   pull_request:
-    branches: [ "main", "development" ]
+    branches: [ "main", "developer" ]
 
 jobs:
   build:
